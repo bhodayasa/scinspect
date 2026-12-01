@@ -9,7 +9,7 @@ description = "Find out what is really inside a single-cell dataset (raw counts 
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
-authors = [{ name = "Yash Bhida" }]
+authors = [{ name = "Yash Bhoda" }]
 keywords = ["single-cell", "scRNA-seq", "anndata", "scanpy", "quality control", "bioinformatics", "normalization"]
 classifiers = [
   "Development Status :: 4 - Beta",
