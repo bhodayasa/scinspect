@@ -4,10 +4,11 @@ title: "scinspect"
 abstract: "Find out what is really inside a single-cell dataset (raw counts or normalized, log base, scaled, gene ID problems) before you analyze it."
 type: software
 authors:
-  - family-names: "Bhida"
+  - family-names: "Bhoda"
     given-names: "Yash"
-version: "0.1.2"
-date-released: "2026-11-30"
+    orcid: "https://orcid.org/0009-0009-5461-1791"
+version: "0.1.3"
+date-released: "2026-12-06"
 license: MIT
 repository-code: "https://github.com/bhodayasa/scinspect"
 url: "https://pypi.org/project/scinspect/"

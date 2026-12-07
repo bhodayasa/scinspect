@@ -1,5 +1,7 @@
 # scinspect
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24704727.svg)](https://doi.org/10.5281/zenodo.24704727)
+
 Check what is inside a single-cell dataset before you analyze it.
 
 When you download an `.h5ad`, a 10x folder, or a CSV, it is often not clear whether the matrix holds
