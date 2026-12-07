@@ -7,8 +7,8 @@ authors:
   - family-names: "Bhoda"
     given-names: "Yash"
     orcid: "https://orcid.org/0009-0009-5461-1791"
-version: "0.1.2"
-date-released: "2026-11-30"
+version: "0.1.3"
+date-released: "2026-12-06"
 license: MIT
 repository-code: "https://github.com/bhodayasa/scinspect"
 url: "https://pypi.org/project/scinspect/"
